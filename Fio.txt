@@ -1,0 +1,8 @@
+Name: Vadim
+Имя: Вадим
+Secondname: Belyaev
+Фамилия: Беляев
+Patronymic: Alecksandrivich
+Отчество: Александрович
+Age: 18
+Возраст: 18
